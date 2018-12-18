@@ -1,1 +1,0 @@
-Created the barebones single user server (skeleton for the server)
