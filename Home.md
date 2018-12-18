@@ -1,2 +1,2 @@
-Welcome to the ComplexSoftware_MiniProject_ClientToServer wiki!
-(This is where the documentation will take place)
+## Welcome to the ComplexSoftware_MiniProject_ClientToServer wiki!
+In this wiki you'll find the information pertaining to how the software was constructed, the work process, and finally how to use said software.
