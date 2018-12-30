@@ -6,4 +6,4 @@ Both the users nickname and the entered IP address are stored as Strings, using 
 
 These values are simply inputted into the variables in the client, by using the getline command, specified to std:cin, meaning it will read the next line the user inputs into the console.
 
-The above actions are put together in a single function that runs when the user starts up the program, called setupUser(). These prompts (for IP, port and name) will only progress to the next action, when the former aciton has been completed by the user inputting their response.
+The above actions are put together in a single function that runs when the user starts up the program, called setupUser(). These prompts (for IP, port and name) will only progress to the next action, when the former action has been completed by the user inputting their response.
