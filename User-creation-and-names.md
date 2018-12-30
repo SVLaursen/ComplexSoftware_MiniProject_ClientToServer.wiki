@@ -1,0 +1,3 @@
+Upon opening the program (as a user) the user is prompted to state the IP and port to connect to the server, as well as prompted to set a nickname.
+
+The users nickname is then stored locally within the client, until a connection has been established between the user and the server. The nickname is then sent to the server along with every message, removing the need for the server to keep track of nicknames and IP's.
